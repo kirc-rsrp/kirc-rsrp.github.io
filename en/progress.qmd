@@ -1,0 +1,11 @@
+---
+title: "Research Updates"
+subtitle: "Seminars, conferences, and publications"
+listing:
+  contents: "progress/*.qmd"
+  type: default
+  sort: "date desc"
+  fields: [date, title, description, categories]
+  categories: true
+  feed: true
+---

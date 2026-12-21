@@ -1,0 +1,22 @@
+---
+title: "Inaugural Issue (2026, No. 1)"
+description: "Special theme: Where is the secular?"
+date: 2026-12-31
+image: cover.png
+citation: false
+google-scholar: false
+toc: false
+listing:
+  contents: "*.qmd"
+  type: default
+  sort: "order"
+  fields: [image, title, author, description]
+---
+
+![](cover.png){fig-alt="Cover of the inaugural issue"}
+
+## Editor's Note
+
+[Introduction to this issue]
+
+## In This Issue

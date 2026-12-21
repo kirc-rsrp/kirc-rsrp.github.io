@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────
+# English edition  (output: /en/ under the site root)
+# 영어판 설정 — 한국어판을 먼저 렌더링한 뒤 이 판을 렌더링해야 합니다.
+# ─────────────────────────────────────────────
+project:
+  type: website
+  output-dir: ../_site/en
+
+lang: en
+
+website:
+  title: "Religion & the Secular"
+  description: "Webzine of the 'Religion and the Secular' Research Unit, Korea Institute for Religion and Culture"
+  site-url: "https://kirc-rsrp.github.io/en/"   # ← replace after publishing
+  favicon: images/favicon.png
+  open-graph: true
+  search: true
+  page-navigation: true
+  navbar:
+    left:
+      - text: "Webzine"
+        href: issues.qmd
+      - text: "Research Updates"
+        href: progress.qmd
+      - text: "About"
+        href: about.qmd
+      - text: "Members"
+        href: members.qmd
+    right:
+      - text: "한국어"
+        href: "#lang-switch"
+      - icon: youtube
+        href: "https://www.youtube.com/@YOUR-CHANNEL"
+        aria-label: YouTube
+  page-footer:
+    left: |
+      © 2026 'Religion and the Secular' Research Unit, KIRC
+    right: |
+      Supported by the National Research Foundation of Korea.
+
+format:
+  html:
+    theme:
+      - cosmo
+      - ../shared/custom.scss
+    toc: false
+    include-after-body: ../shared/lang-switch.html

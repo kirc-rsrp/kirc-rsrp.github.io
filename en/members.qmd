@@ -1,0 +1,47 @@
+---
+title: "Members"
+---
+
+## Principal Investigator
+
+::: {.grid}
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="Photo of the principal investigator"}
+
+[Name]{.name}
+[Principal Investigator]{.role}
+[Field]{.field}
+:::
+:::
+
+## Co-Investigators
+
+::: {.grid}
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="Photo of a co-investigator"}
+
+[Name]{.name}
+[Co-Investigator]{.role}
+[Field]{.field}
+:::
+
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="Photo of a co-investigator"}
+
+[Name]{.name}
+[Co-Investigator]{.role}
+[Field]{.field}
+:::
+:::
+
+## Research Fellows
+
+::: {.grid}
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="Photo of a research fellow"}
+
+[Name]{.name}
+[Research Fellow]{.role}
+[Field]{.field}
+:::
+:::

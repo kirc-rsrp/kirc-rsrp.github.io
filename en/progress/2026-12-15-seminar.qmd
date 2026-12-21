@@ -1,0 +1,14 @@
+---
+title: "[Research Seminar No. N] Talk Title"
+date: 2026-12-15
+description: "Speaker · Venue · Key discussion"
+categories: [Seminar]
+---
+
+- Date: 15 December 2026
+- Venue: [Venue]
+- Speaker: [Name], "[Title]"
+
+## Discussion
+
+[Summary]

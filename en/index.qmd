@@ -1,0 +1,45 @@
+---
+pagetitle: "Religion & the Secular — Webzine"
+page-layout: full
+title-block-banner: false
+listing:
+  - id: latest-articles
+    contents: "issues/*/!(index).qmd"
+    type: grid
+    grid-columns: 3
+    sort: "date desc"
+    max-items: 6
+    fields: [image, title, author, date, description]
+    feed: true
+  - id: latest-news
+    contents: "progress/*.qmd"
+    type: table
+    sort: "date desc"
+    max-items: 4
+    fields: [date, title]
+    sort-ui: false
+    filter-ui: false
+    field-display-names:
+      date: "Date"
+      title: "News"
+---
+
+::: {.hero}
+[RELIGION & THE SECULAR · WEBZINE]{.kicker}
+
+# Rethinking Religion and the Secular
+
+[The 'Religion and the Secular' Research Unit at the Korea Institute for Religion and Culture conducts comparative research on secularism and post-secularism in global cultural contexts. This webzine shares ideas and field notes from our work.]{.lead}
+:::
+
+## Latest Articles
+
+::: {#latest-articles}
+:::
+
+[All issues →](issues.qmd)
+
+## News
+
+::: {#latest-news}
+:::

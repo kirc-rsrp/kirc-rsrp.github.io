@@ -1,0 +1,25 @@
+---
+title: "Field Notes: [Title]"
+author:
+  - name: "Author Name"
+    affiliation: "Korea Institute for Religion and Culture"
+date: 2026-12-31
+order: 2
+description: "Field notes in photos and video (example of images and YouTube embeds)"
+image: ../../images/placeholder-article.png
+categories: [Field Notes, Video]
+---
+
+## Photos
+
+![Caption goes here. (Photo: [Name], 2026)](../../images/placeholder-article.png){fig-alt="Example field photo"}
+
+::: {layout-ncol=2}
+![Left caption](../../images/placeholder-article.png){fig-alt="Example photo 1"}
+
+![Right caption](../../images/placeholder-article.png){fig-alt="Example photo 2"}
+:::
+
+## Video
+
+{{< video https://www.youtube-nocookie.com/embed/VIDEO_ID title="Video title" >}}

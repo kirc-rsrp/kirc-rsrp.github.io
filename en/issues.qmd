@@ -1,0 +1,11 @@
+---
+title: "Webzine"
+subtitle: "All issues"
+listing:
+  contents: "issues/*/index.qmd"
+  type: default
+  sort: "date desc"
+  fields: [image, title, date, description]
+  categories: false
+  feed: true
+---

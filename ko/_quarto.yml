@@ -1,0 +1,48 @@
+# ─────────────────────────────────────────────
+# 한국어판 설정  (출력 위치: 사이트 루트 /)
+# ─────────────────────────────────────────────
+project:
+  type: website
+  output-dir: ../_site
+
+lang: ko
+
+website:
+  title: "종교와 세속"
+  description: "한국종교문화연구소 「종교와 세속」 연구단 웹진"
+  site-url: "https://kirc-rsrp.github.io/"
+  favicon: images/favicon.png
+  open-graph: true
+  search: true
+  page-navigation: true
+  navbar:
+    left:
+      - text: "웹진"
+        href: issues.qmd
+      - text: "연구 진행상황"
+        href: progress.qmd
+      - text: "연구단 소개"
+        href: about.qmd
+      - text: "구성원"
+        href: members.qmd
+    right:
+      - text: "English"
+        href: "#lang-switch"
+      - icon: youtube
+        href: "https://www.youtube.com/@YOUR-CHANNEL"     # ← 연구단 유튜브 채널
+        aria-label: 유튜브
+      - text: "구독하기"
+        href: "https://maily.so/YOUR-ID"                   # ← 메일리 구독 페이지
+  page-footer:
+    left: |
+      © 2026 한국종교문화연구소 「종교와 세속」 연구단
+    right: |
+      이 연구단은 한국연구재단 인문사회연구소지원사업의 지원을 받습니다.
+
+format:
+  html:
+    theme:
+      - cosmo
+      - ../shared/custom.scss
+    toc: false
+    include-after-body: ../shared/lang-switch.html

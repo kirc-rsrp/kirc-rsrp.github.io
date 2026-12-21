@@ -1,0 +1,6 @@
+# Defaults for every article under issues/
+citation: true
+google-scholar: true
+title-block-banner: false
+toc: true
+appendix-style: default

@@ -1,0 +1,53 @@
+---
+title: "구성원"
+---
+
+<!--
+  구성원 한 명은 아래 ::: {.member-card} 블록 하나입니다.
+  사진은 images/members/ 폴더에 넣고 파일 이름을 맞춰 주세요(정사각형 권장).
+  사람이 늘면 블록을 복사해 붙이면 됩니다. g-col-6 g-col-md-3 = 휴대폰 2명, PC 4명씩 한 줄.
+-->
+
+## 연구책임자
+
+::: {.grid}
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="연구책임자 사진"}
+
+[이름]{.name}
+[연구책임자]{.role}
+[전공 분야]{.field}
+:::
+:::
+
+## 공동연구원
+
+::: {.grid}
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="공동연구원 사진"}
+
+[이름]{.name}
+[공동연구원]{.role}
+[전공 분야]{.field}
+:::
+
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="공동연구원 사진"}
+
+[이름]{.name}
+[공동연구원]{.role}
+[전공 분야]{.field}
+:::
+:::
+
+## 전임연구인력
+
+::: {.grid}
+::: {.g-col-6 .g-col-md-3 .member-card}
+![](images/members/placeholder.png){fig-alt="전임연구원 사진"}
+
+[이름]{.name}
+[전임연구원]{.role}
+[전공 분야]{.field}
+:::
+:::

@@ -1,0 +1,13 @@
+---
+title: "웹진"
+subtitle: "호별 목록"
+listing:
+  contents: "issues/*/index.qmd"
+  type: default
+  sort: "date desc"
+  fields: [image, title, date, description]
+  categories: false
+  feed: true
+---
+
+<!-- 새 호를 내려면 issues/ 아래에 폴더를 만들고 index.qmd(호 표지)를 넣으면 이 목록에 자동으로 추가됩니다. -->

@@ -1,0 +1,35 @@
+---
+title: "현장 기록: [제목]"
+author:
+  - name: "필자이름"
+    affiliation: "한국종교문화연구소"
+date: 2026-12-31
+order: 2
+description: "사진과 영상으로 보는 현장 기록 (사진·유튜브 영상 넣는 예시)"
+image: ../../images/placeholder-article.png
+categories: [현장 기록, 영상]
+---
+
+## 사진 넣기
+
+사진 파일은 이 글과 같은 폴더(issues/2026-vol01/)에 넣고 아래처럼 씁니다.
+긴 변 1,600px 정도로 줄여 올리면 용량을 아낄 수 있습니다.
+
+![사진 설명을 여기에 씁니다. (촬영: [이름], 2026)](../../images/placeholder-article.png){fig-alt="현장 사진 예시"}
+
+사진 두 장을 나란히 놓을 때는 다음과 같이 씁니다.
+
+::: {layout-ncol=2}
+![왼쪽 사진 설명](../../images/placeholder-article.png){fig-alt="예시 사진 1"}
+
+![오른쪽 사진 설명](../../images/placeholder-article.png){fig-alt="예시 사진 2"}
+:::
+
+## 유튜브 영상 넣기
+
+유튜브에 올린 영상의 주소를 아래 한 줄에 넣으면 됩니다.
+(유튜브 업로드 시 '퍼가기 허용'이 켜져 있어야 재생됩니다.)
+
+{{< video https://www.youtube-nocookie.com/embed/VIDEO_ID title="영상 제목" >}}
+
+<!-- VIDEO_ID는 유튜브 주소 https://www.youtube.com/watch?v=VIDEO_ID 의 v= 뒷부분입니다. -->

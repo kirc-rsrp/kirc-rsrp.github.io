@@ -1,0 +1,9 @@
+# issues/ 폴더 안의 모든 글에 공통으로 적용되는 설정
+# - citation: 글 끝에 '인용하기'(BibTeX 포함) 블록을 자동으로 붙입니다.
+# - google-scholar: 구글 학술검색이 읽는 메타데이터를 넣습니다.
+citation: true
+google-scholar: true
+title-block-banner: false
+toc: true
+toc-title: "목차"
+appendix-style: default

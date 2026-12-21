@@ -1,0 +1,24 @@
+---
+title: "창간호 (2026년 제1호)"
+description: "특집: 세속은 어디에 있는가"
+date: 2026-12-31
+image: cover.png
+citation: false
+google-scholar: false
+toc: false
+listing:
+  contents: "*.qmd"
+  type: default
+  sort: "order"
+  fields: [image, title, author, description]
+---
+
+![](cover.png){fig-alt="창간호 표지"}
+
+## 이번 호를 펴내며
+
+<!-- 이번 호의 기획 의도를 한두 문단으로 적습니다. -->
+
+[이번 호 소개 글]
+
+## 이번 호의 글

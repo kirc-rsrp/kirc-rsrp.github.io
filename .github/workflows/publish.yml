@@ -1,0 +1,49 @@
+# main 브랜치에 변경 사항이 올라오면 한국어판 → 영어판 순서로 사이트를 만들어 GitHub Pages에 게시합니다.
+name: 웹진 게시
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # Actions 탭에서 수동 실행도 가능
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.6.40
+
+      # 순서 중요: 한국어판이 _site 전체를 새로 만들고, 영어판이 그 안의 _site/en 을 채웁니다.
+      - name: 한국어판 렌더링
+        run: quarto render
+        working-directory: ko
+
+      - name: 영어판 렌더링
+        run: quarto render
+        working-directory: en
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

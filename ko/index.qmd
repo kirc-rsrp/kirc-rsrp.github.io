@@ -1,0 +1,47 @@
+---
+pagetitle: "종교와 세속 — 연구단 웹진"
+page-layout: full
+title-block-banner: false
+listing:
+  - id: latest-articles
+    contents: "issues/*/!(index).qmd"
+    type: grid
+    grid-columns: 3
+    sort: "date desc"
+    max-items: 6
+    fields: [image, title, author, date, description]
+    feed: true
+  - id: latest-news
+    contents: "progress/*.qmd"
+    type: table
+    sort: "date desc"
+    max-items: 4
+    fields: [date, title]
+    sort-ui: false
+    filter-ui: false
+    field-display-names:
+      date: "날짜"
+      title: "소식"
+---
+
+::: {.hero}
+[RELIGION & THE SECULAR · WEBZINE]{.kicker}
+
+# 종교와 세속을 다시 묻다
+
+[한국종교문화연구소 「종교와 세속」 연구단은 글로벌 문화 맥락에서 세속주의와 포스트세속주의를 비교 연구합니다. 웹진에서는 연구 과정에서 나온 생각과 현장의 기록을 함께 나눕니다.]{.lead}
+
+[웹진 구독하기](https://maily.so/YOUR-ID){.btn-subscribe}
+:::
+
+## 최근 글
+
+::: {#latest-articles}
+:::
+
+[모든 호 보기 →](issues.qmd)
+
+## 연구단 소식
+
+::: {#latest-news}
+:::

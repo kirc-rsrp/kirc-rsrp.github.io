@@ -1,0 +1,59 @@
+/*-- scss:defaults --*/
+// 웹진 공통 스타일 (한국어·영어판이 함께 사용)
+// 색과 글꼴은 여기서만 바꾸면 두 언어판에 모두 적용됩니다.
+
+$primary: #7a2e2e;        // 주조색: 짙은 적갈색
+$body-color: #222222;
+$link-color: $primary;
+$navbar-bg: #ffffff;
+$navbar-fg: #222222;
+$navbar-hl: $primary;
+$footer-bg: #f6f4f1;
+
+$font-family-sans-serif: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+$headings-font-family: "Noto Serif KR", "Georgia", serif;
+$font-size-root: 17px;
+$line-height-base: 1.8;
+
+/*-- scss:rules --*/
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap");
+
+body { word-break: keep-all; }
+
+.navbar-brand .navbar-title { font-family: $headings-font-family; font-weight: 700; letter-spacing: -0.02em; }
+.navbar { border-bottom: 1px solid #e6e2dc; }
+
+// 표지(히어로) 영역
+.hero {
+  padding: 3.2rem 0 2.4rem;
+  border-bottom: 1px solid #e6e2dc;
+  margin-bottom: 2rem;
+  .kicker { color: $primary; font-weight: 600; letter-spacing: 0.08em; font-size: 0.85rem; text-transform: uppercase; }
+  h1 { font-size: 2.4rem; margin: 0.4rem 0 0.8rem; border: none; }
+  p.lead { color: #555; max-width: 42rem; }
+}
+
+// 구독 버튼
+.btn-subscribe {
+  display: inline-block; padding: 0.55rem 1.3rem; border-radius: 2rem;
+  background: $primary; color: #fff !important; text-decoration: none; font-weight: 600;
+  &:hover { opacity: 0.88; }
+}
+
+// 구성원 카드
+.member-card {
+  text-align: center;
+  img { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; margin-bottom: 0.6rem; }
+  .name, .role, .field { display: block; }
+  .name { font-weight: 700; font-size: 1.05rem; margin: 0; }
+  .role { color: #777; font-size: 0.9rem; margin: 0; }
+  .field { font-size: 0.85rem; margin-top: 0.3rem; }
+}
+
+// 목록(그리드) 카드
+.quarto-grid-item .card-title { font-family: $headings-font-family; }
+.quarto-grid-item img { aspect-ratio: 16 / 9; object-fit: cover; }
+
+// 사진 캡션
+figure figcaption, .figure-caption { font-size: 0.85rem; color: #666; }

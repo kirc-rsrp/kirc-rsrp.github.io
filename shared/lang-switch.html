@@ -1,0 +1,28 @@
+<!--
+  언어 전환 스크립트
+  - 한국어판은 사이트 루트(/), 영어판은 /en/ 아래에 같은 파일 구조로 놓입니다.
+  - 메뉴의 "English" / "한국어" 링크를 누르면 같은 페이지의 다른 언어판으로 이동하고,
+    대응 페이지가 아직 없으면 그 언어판의 첫 화면으로 이동합니다.
+-->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var meta = document.querySelector('meta[name="quarto:offset"]');
+  var offset = meta ? meta.getAttribute("content") : "./";
+  var isEnglish = document.documentElement.lang === "en";
+  var here = new URL(offset, window.location.href);          // 현재 언어판의 루트
+  var rel = window.location.pathname.slice(here.pathname.length);
+  var targetRoot = isEnglish ? new URL("../", here) : new URL("en/", here);
+  var target = new URL(rel || "index.html", targetRoot);
+
+  document.querySelectorAll('a[href$="#lang-switch"]').forEach(function (a) {
+    a.setAttribute("href", target.href);
+    a.addEventListener("click", function (e) {
+      if (window.location.protocol === "file:") return;
+      e.preventDefault();
+      fetch(target.href, { method: "HEAD" })
+        .then(function (r) { window.location.href = r.ok ? target.href : targetRoot.href; })
+        .catch(function () { window.location.href = targetRoot.href; });
+    });
+  });
+});
+</script>
