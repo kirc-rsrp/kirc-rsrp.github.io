@@ -29,7 +29,7 @@ listing:
 
 # Rethinking Religion and the Secular
 
-[The 'Religion and the Secular' Research Unit at the Korea Institute for Religion and Culture conducts comparative research on secularism and post-secularism in global cultural contexts. This webzine shares ideas and field notes from our work.]{.lead}
+[The Religion and the Secular Research Program at The Korea institute for Religion & Culture conducts comparative research on secularism and post-secularism in global cultural contexts. This webzine shares ideas and field notes from our work.]{.lead}
 :::
 
 ## Latest Articles

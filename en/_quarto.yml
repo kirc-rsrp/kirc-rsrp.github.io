@@ -10,7 +10,7 @@ lang: en
 
 website:
   title: "Religion & the Secular"
-  description: "Webzine of the 'Religion and the Secular' Research Unit, Korea Institute for Religion and Culture"
+  description: "Webzine of the Religion and the Secular Research Program, The Korea institute for Religion & Culture"
   site-url: "https://kirc-rsrp.github.io/en/"   # ← replace after publishing
   favicon: images/favicon.png
   open-graph: true
@@ -34,7 +34,7 @@ website:
         aria-label: YouTube
   page-footer:
     left: |
-      © 2026 'Religion and the Secular' Research Unit, KIRC
+      © 2026 Religion and the Secular Research Program, KIRC
     right: |
       Supported by the National Research Foundation of Korea.
 

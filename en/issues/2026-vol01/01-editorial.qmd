@@ -2,7 +2,7 @@
 title: "Editorial: Why Ask About 'the Secular' Now?"
 author:
   - name: "Author Name"
-    affiliation: "Korea Institute for Religion and Culture"
+    affiliation: "The Korea institute for Religion & Culture"
 date: 2026-12-31
 order: 1
 description: "Launching the webzine Religion & the Secular"

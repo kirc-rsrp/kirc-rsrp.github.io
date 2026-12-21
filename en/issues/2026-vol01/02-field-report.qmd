@@ -2,7 +2,7 @@
 title: "Field Notes: [Title]"
 author:
   - name: "Author Name"
-    affiliation: "Korea Institute for Religion and Culture"
+    affiliation: "The Korea institute for Religion & Culture"
 date: 2026-12-31
 order: 2
 description: "Field notes in photos and video (example of images and YouTube embeds)"
